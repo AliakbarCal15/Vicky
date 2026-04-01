@@ -110,8 +110,22 @@ const Index = () => {
             <MessageCircle className="h-4 w-4" /> WhatsApp Us
           </a>
         </div>
-        <p className="mt-4 text-xs text-muted-foreground">© 2026 Taxi Service Ujjain. All rights reserved.</p>
-      </footer>
+<p className="mt-4 text-xs text-muted-foreground">
+  © 2026 Taxi Service Ujjain. All rights reserved.
+</p>
+
+<p className="mt-2 text-xs text-muted-foreground">
+  Developed by{" "}
+  <a
+    href="https://hussainiitservices.com/"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="underline hover:text-primary"
+  >
+    Hussaini IT Services
+  </a>
+</p>
+</footer>
 
       {/* Floating Buttons */}
       <FloatingButtons />
